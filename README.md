@@ -196,12 +196,14 @@ The report uses a consistent, modern analytics-focused visual style:
 │
 ├── 📊 Netflix_dashboard.pbix
 ├── 📄 README.md
+├── 📁 Assets
+├── 📁 Dataset
 └── 📁 Output
-    ├── Page - 1.png
-    ├── Page - 2.png
-    ├── Page - 3.png
-    ├── Page - 4.png
-    └── Page - 5.png
+    ├── 1. Overview.png
+    ├── 2. Content Analysis.png
+    ├── 3. Country & Genre.png
+    ├── 4. Trends & Insights.png
+    └── 5. Audience Analysis.png
 ```
 
 ---
