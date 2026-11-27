@@ -33,6 +33,7 @@ The report is organized into five main pages:
 ## 🖼️ Dashboard Preview
 
 ### 🏠 Page 1: Overview
+<img width="760" height="427" alt="1  Overview" src="https://github.com/user-attachments/assets/4415dd6c-0c19-4b86-87ca-61cc3a32a7a5" />
 
 <p align="center">
 
@@ -50,6 +51,7 @@ This page provides a high-level view of the Netflix catalog, including content t
 ### 🎞️ Page 2: Content Analysis
 
 <p align="center">
+<img width="759" height="430" alt="2  Content Analysis" src="https://github.com/user-attachments/assets/a1e8942f-6346-41be-8baf-40c70b892e6b" />
 
 </p>
 
@@ -65,6 +67,7 @@ This page focuses on content characteristics and provides deeper analysis of dur
 ### 🌍 Page 3: Country & Genre
 
 <p align="center">
+<img width="757" height="427" alt="3  Country   Genre" src="https://github.com/user-attachments/assets/149b6133-e7ef-43a5-8040-bb071aa6656f" />
 
 </p>
 
@@ -80,6 +83,7 @@ This page explores the relationship between geography and content, comparing cou
 ### 📈 Page 4: Trends & Insights
 
 <p align="center">
+<img width="759" height="428" alt="4  Trends   Insights" src="https://github.com/user-attachments/assets/b29e6d49-5ddc-41c2-8e45-d31c22b7861f" />
 
 </p>
 
@@ -95,6 +99,7 @@ This page analyzes how Netflix's content has changed over time through release t
 ### 👥 Page 5: Audience Analysis
 
 <p align="center">
+<img width="756" height="425" alt="5  Audience Analysis" src="https://github.com/user-attachments/assets/2ff75a14-89b0-42e7-b1aa-71860a2aef55" />
 
 </p>
 
